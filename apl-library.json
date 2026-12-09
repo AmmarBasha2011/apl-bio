@@ -1,20 +1,20 @@
 {
-  "name": "bio",
-  "package": "bio",
-  "version": "1.0.0",
-  "title": "مكتبة bio — مكتبة biorun للغة APL للغة APL",
-  "description": "مكتبة biorun للغة APL. كلمات عربية للغة APL تلف حزمة biorun.",
-  "entry": "bio_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bio"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bio"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bio"
+ "name": "bio",
+ "package": "bio",
+ "version": "1.0.0",
+ "title": "مكتبة bio للغة APL",
+ "description": "مكتبة biorun للغة APL. كلمات عربية للغة APL تلف حزمة biorun.",
+ "entry": "bio_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bio"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bio"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bio"
 }
